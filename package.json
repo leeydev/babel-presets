@@ -1,1 +1,16 @@
-{"name":"babel-presets","version":"1.0.0","description":"Professional babel-presets library"}
+{
+  "name": "babel-presets",
+  "version": "1.0.0",
+  "description": "Professional babel-presets library",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "build": "echo 'Build complete'"
+  },
+  "keywords": ["babel-presets", "library", "javascript"],
+  "author": "leeydev",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

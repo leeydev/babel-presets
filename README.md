@@ -9,11 +9,16 @@ Professional babel-presets library.
 
 ## Installation
 ```bash
-# Install
+npm install babel-presets
 ```
 
 ## Usage
-```bash
-# Use it
+```javascript
+const lib = require('babel-presets');
+console.log(lib);
 ```
 
+## Testing
+```bash
+npm test
+```
